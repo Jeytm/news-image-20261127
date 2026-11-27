@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+no-grain.png
+transcripts.tar.gz
+out/
